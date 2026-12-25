@@ -1,0 +1,93 @@
+# Hexo Configuration
+# Docs: https://hexo.io/docs/configuration
+
+## Site
+title: 拾光笔记
+subtitle: 记录技术、阅读与一点点思考
+description: 一个不需要服务器的个人博客，用 Hexo 与安知鱼主题生成纯静态页面。
+keywords: [博客, Hexo, 安知鱼, 静态站点]
+author: 你的名字
+language: zh-cn
+timezone: Asia/Shanghai
+
+## URL
+## 上线时把 url 换成你的正式域名
+url: https://DAFEIYU5211.github.io
+root: ./
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true
+  trailing_html: false
+
+## Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+## Writing
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+highlight:
+  enable: true
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+
+## Category & Tag
+default_category: 未分类
+category_map:
+tag_map:
+
+## Date / Time format
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: mtime
+
+## Pagination
+per_page: 10
+pagination_dir: page
+
+## Search (local search index for AnZhiYu)
+search:
+  path: search.xml
+  field: post
+  content: true
+
+## Extensions
+theme: tranquilpeak
+
+## Deployment
+deploy:
+  type: git
+  repository:
+  branch: main
+
+## Feed & Sitemap
+feed:
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content: true
+sitemap:
+  path: sitemap.xml
+  changefreq: monthly
+  priority: 0.6
